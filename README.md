@@ -2,7 +2,7 @@
 
 2D bounding-box dataset (`rectanglelabels`) created in **Label Studio** across **10 Nigerian urban road scene images** (`Img_001.jpg`–`Img_010.jpg`), totaling **60 annotated vehicle instances**.
 
-![Annotated Road Scene Overview](./samples/IMG_001.png)
+![Annotated Road Scene Overview](https://raw.githubusercontent.com/adedejiperee/data-annotation-projects/main/nigerian-urban-vehicle-detection/samples/IMG_001.png)
 
 *Sample 1 (`Img_001.jpg`, `5968 × 3979`): **3 bounding boxes** (`Cars`: 3), capturing two full passenger vehicles along the roadway and one partially truncated vehicle at the left frame border (`x = 0`) while excluding surrounding buildings, poles, and road markings.*
 
@@ -23,7 +23,7 @@
 
 ## Before & After Annotation Comparison
 
-![Before and After Multi-Lane Highway Annotation](./samples/IMG_002.png)
+![Before and After Multi-Lane Highway Annotation](https://raw.githubusercontent.com/adedejiperee/data-annotation-projects/main/nigerian-urban-vehicle-detection/samples/IMG_002.png)
 
 *Sample 2 (`Img_002.jpg`, `4500 × 3000`): Side-by-side comparison showing the raw scene alongside **22 bounding boxes** (`Cars`: 13, `Motorcycle`: 4, `Tricycle`: 3, `Bus`: 2) across foreground and mid-distance carriageways, while leaving distant, low-clarity background traffic unlabelled.*
 
