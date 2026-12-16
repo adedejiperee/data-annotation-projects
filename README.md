@@ -4,7 +4,7 @@
 
 ![Annotated Road Scene Overview](https://raw.githubusercontent.com/adedejiperee/data-annotation-projects/main/nigerian-urban-vehicle-detection/samples/IMG_001.png)
 
-*Sample 1 (`Img_001.jpg`, `5968 × 3979`): **3 bounding boxes** (`Cars`: 3), capturing two full passenger vehicles along the roadway and one partially truncated vehicle at the left frame border (`x = 0`) while excluding surrounding buildings, poles, and road markings.*
+*Sample 1 (`IMG_001.png`): Annotated urban road scene showing **4 bounding boxes** around visible vehicles (one dark SUV on the left, two sedans ahead in the centre, and one red sedan on the right), excluding surrounding road surfaces, streetlights, and buildings.*
 
 ## Directory Structure
 
@@ -25,11 +25,11 @@
 
 ![Before and After Multi-Lane Highway Annotation](https://raw.githubusercontent.com/adedejiperee/data-annotation-projects/main/nigerian-urban-vehicle-detection/samples/IMG_002.png)
 
-*Sample 2 (`Img_002.jpg`, `4500 × 3000`): Side-by-side comparison showing the raw scene alongside **22 bounding boxes** (`Cars`: 13, `Motorcycle`: 4, `Tricycle`: 3, `Bus`: 2) across foreground and mid-distance carriageways, while leaving distant, low-clarity background traffic unlabelled.*
+*Sample 2 (`IMG_002.png`): Side-by-side before-and-after comparison showing the unlabelled highway scene on the left and **5 annotated bounding boxes** on the right (one minibus/van and four commercial/heavy trucks across the foreground and mid-distance lanes).*
 
 ## Annotation Notes
 
-- **Scope:** Rectangular boxes (`type: "rectanglelabels"`) mark visible vehicles (`Cars`, `Bus`, `Truck`, `Motorcycle`, and `Tricycle`) while leaving non-target elements such as pedestrians, buildings, poles, and road surfaces unlabelled.
+- **Scope:** Rectangular boxes (`type: "rectanglelabels"`) mark visible vehicles (`Cars`, `Bus`, `Truck`, `Motorcycle`, and `Tricycle`) while leaving non-target elements such as pedestrians, buildings, poles, hills, and road surfaces unlabelled.
 - **Boundaries & Occlusion:** Overlapping vehicles were annotated separately, and vehicles cut off by frame edges or partially obstructed were bounded around their visible extent.
 - **Scale & Clarity:** Annotations focus on identifiable vehicles across the 10 scenes, with distant or unclear background traffic left unlabelled and annotated box areas starting around `796 px²` (`Img_002.jpg`) upward.
 
