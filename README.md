@@ -4,4 +4,4 @@ A collection of computer vision and structured data annotation projects created 
 
 ## Projects
 
-- [Nigerian Urban Vehicle Detection](./nigerian-urban-vehicle-detection/) — 2D bounding-box dataset (`Cars`, `Motorcycle`, `Bus`, `Truck`, `Tricycle`) across 10 Nigerian urban road scene images (60 annotated instances), including JSON exports (`annotations/`) and visual samples (`samples/`).
+- [Nigerian Urban Vehicle Detection](./nigerian-urban-vehicle-detection/) — A manually annotated 2D object-detection dataset of 10 Nigerian urban road scene images created using Label Studio. The project applies rectangular bounding boxes to identify and classify visible vehicles in Nigerian urban environments, using imagery from Abuja and Lagos.
