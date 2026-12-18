@@ -1,6 +1,6 @@
 # Data Annotation Projects
 
-A collection of computer vision and structured data annotation projects created in **Label Studio**, organized by dataset and annotation task.
+A collection of computer vision and structured data annotation projects.
 
 ## Projects
 
