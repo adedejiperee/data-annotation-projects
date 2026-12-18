@@ -71,8 +71,8 @@ The project produced a dataset of 10 annotated urban road scene images, containi
 - 10 annotated Nigerian urban road scene images.
 - 60 manually created bounding-box annotations.
 - Five vehicle classification categories.
-- Label Studio JSON annotation export (`annotations/project-2-at-2026-12-16-15-12-f2608469.json`).
-- Visual annotation samples for inspection (`samples/IMG_001.png`, `samples/IMG_002.png`).
+- Label Studio JSON annotation export.
+- Visual annotation samples for inspection.
 
 **Before & After Comparison**
 
